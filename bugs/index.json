@@ -133,11 +133,11 @@
     {
       "id": "2026-12-13_00-37-03_all-objects-have-the-build-menu-options-f6f5",
       "title": "All objects have the build menu options outside of building mode",
-      "status": "open",
+      "status": "in-progress",
       "priority": "Medium",
       "category": "Construction",
       "createdAt": "2026-12-13T06:37:03.078762300Z",
-      "updatedAt": "2026-12-13T06:37:03.078762300Z",
+      "updatedAt": "2026-12-13T14:17:38.858Z",
       "reporter": "joe",
       "marks": 1,
       "summary": "All building mode features on objects in the house show when you are not in building mode (Ignore tile coordnate)",
