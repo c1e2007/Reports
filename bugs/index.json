@@ -2,6 +2,22 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_05-16-54_configure-boss-lair-display-nothing-happ-ad50",
+      "title": "Configure Boss lair display: nothing happens",
+      "status": "open",
+      "priority": "Medium",
+      "category": "Construction",
+      "createdAt": "2026-12-13T11:16:54.376902500Z",
+      "updatedAt": "2026-12-13T11:16:54.376902500Z",
+      "reporter": "joe",
+      "marks": 1,
+      "summary": "Configure Boss lair display (object 29157, option 1) at 10357, 125, 1 says \"Nothing interesting happens.\"",
+      "where": "10357, 124, 1",
+      "tags": [
+        "Not built yet"
+      ]
+    },
+    {
       "id": "2026-12-13_01-06-25_plugin-changes-d4f4",
       "title": "Plugin Changes",
       "status": "open",
