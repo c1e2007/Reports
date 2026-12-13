@@ -2,11 +2,17 @@
   "id": "2026-12-13_00-37-03_all-objects-have-the-build-menu-options-f6f5",
   "status": "in-progress",
   "createdAt": "2026-12-13T06:37:03.078762300Z",
-  "updatedAt": "2026-12-13T14:17:38.858Z",
+  "updatedAt": "2026-12-13T14:18:44.612Z",
   "title": "All objects have the build menu options outside of building mode",
   "priority": "Medium",
   "category": "Construction",
-  "notes": [],
+  "notes": [
+    {
+      "text": "Can't enter home after first fix (only building mode lets you in now)",
+      "by": "c1e2007",
+      "at": "2026-12-13T14:18:44.612Z"
+    }
+  ],
   "claudeNotes": [],
   "format": "callout-report/1",
   "report_id": "2026-12-13_00-37-03_all-objects-have-the-build-menu-options",
