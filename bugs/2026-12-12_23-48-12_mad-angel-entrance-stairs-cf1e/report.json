@@ -1,0 +1,6559 @@
+{
+  "id": "2026-12-12_23-48-12_mad-angel-entrance-stairs-cf1e",
+  "status": "open",
+  "createdAt": "2026-12-13T05:48:12.445139200Z",
+  "updatedAt": "2026-12-13T05:48:12.445139200Z",
+  "title": "Mad Angel - Entrance/Stairs",
+  "priority": "Medium",
+  "category": "Bosses",
+  "notes": [],
+  "claudeNotes": [],
+  "format": "callout-report/1",
+  "report_id": "2026-12-12_23-48-12_mad-angel-entrance-stairs",
+  "reporter": "joe",
+  "captured_at": "2026-12-13T05:48:12.445139200Z",
+  "captured_at_local": "2026-12-12T23:48:12.445139200-06:00",
+  "plugin_version": "1.4.0",
+  "coordinates_note": "screen_bounds, from and to are game canvas pixels. screenshot.png is drawn at 2x canvas size; clean.png is the client's own frame.",
+  "annotations": [
+    {
+      "badge": 1,
+      "type": "ARROW",
+      "note": "entrance",
+      "from": [
+        742,
+        263
+      ],
+      "to": [
+        605,
+        328
+      ],
+      "points_at": {
+        "label": "Object Church pew (62250)",
+        "screen_bounds": [
+          546,
+          297,
+          80,
+          63
+        ],
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62250,
+        "name": "Church pew",
+        "actions": [
+          "Climb"
+        ],
+        "world_point": [
+          2538,
+          2215,
+          0
+        ],
+        "scene": [
+          50,
+          48
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          2
+        ],
+        "orientation": 512,
+        "loc_shape": 10,
+        "loc_rotation": 1,
+        "distance": 1
+      }
+    },
+    {
+      "badge": 2,
+      "type": "ARROW",
+      "note": "stairs",
+      "from": [
+        540,
+        200
+      ],
+      "to": [
+        462,
+        329
+      ],
+      "points_at": {
+        "label": "Object Staircase (62254)",
+        "screen_bounds": [
+          394,
+          289,
+          96,
+          89
+        ],
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62254,
+        "name": "Staircase",
+        "actions": [
+          "Climb-down"
+        ],
+        "world_point": [
+          2541,
+          2213,
+          0
+        ],
+        "scene": [
+          53,
+          45
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "distance": 2
+      }
+    }
+  ],
+  "client": {
+    "revision": 242,
+    "world": 255,
+    "game_state": "LOGGED_IN",
+    "tick": 191,
+    "gpu": true,
+    "fps": 60,
+    "canvas": [
+      1098,
+      672
+    ],
+    "image": [
+      1647,
+      1009
+    ],
+    "stretched": true,
+    "viewport": [
+      0,
+      0,
+      1098,
+      672
+    ]
+  },
+  "camera": {
+    "yaw": 5774,
+    "pitch": 2902,
+    "scale": 619,
+    "x": 7337,
+    "y": 6639,
+    "z": -3105
+  },
+  "player": {
+    "name": "joe",
+    "combat_level": 126,
+    "world_point": [
+      2539,
+      2215,
+      0
+    ],
+    "region_id": 10018,
+    "region_local": [
+      43,
+      39,
+      0
+    ],
+    "scene": [
+      51,
+      47
+    ],
+    "worldview": 0,
+    "instanced": false,
+    "map_regions": [
+      9761,
+      9762,
+      9763,
+      10017,
+      10018,
+      10019,
+      10273,
+      10274,
+      10275
+    ],
+    "animation": -1,
+    "pose_animation": 808,
+    "orientation": 256,
+    "run_energy": 100
+  },
+  "mouse_at_capture": [
+    698,
+    333
+  ],
+  "menu_at_capture": [
+    {
+      "option": "Walk here",
+      "target": "",
+      "action": "WALK",
+      "id": 0
+    },
+    {
+      "option": "Mark",
+      "target": "Tile",
+      "action": "RUNELITE",
+      "id": 0
+    },
+    {
+      "option": "Add",
+      "target": "Note",
+      "action": "RUNELITE",
+      "id": 0
+    },
+    {
+      "option": "Place",
+      "target": "Object",
+      "action": "RUNELITE",
+      "id": 0
+    },
+    {
+      "option": "Cancel",
+      "target": "",
+      "action": "CANCEL",
+      "id": 0
+    }
+  ],
+  "open_interfaces": [
+    122,
+    160,
+    162,
+    163,
+    164,
+    303,
+    651,
+    660,
+    708
+  ],
+  "inventory": [],
+  "equipment": [],
+  "skills": {
+    "Attack": [
+      99,
+      99
+    ],
+    "Defence": [
+      99,
+      99
+    ],
+    "Strength": [
+      99,
+      99
+    ],
+    "Hitpoints": [
+      99,
+      99
+    ],
+    "Ranged": [
+      99,
+      99
+    ],
+    "Prayer": [
+      99,
+      99
+    ],
+    "Magic": [
+      99,
+      99
+    ],
+    "Cooking": [
+      99,
+      99
+    ],
+    "Woodcutting": [
+      99,
+      99
+    ],
+    "Fletching": [
+      99,
+      99
+    ],
+    "Fishing": [
+      99,
+      99
+    ],
+    "Firemaking": [
+      99,
+      99
+    ],
+    "Crafting": [
+      99,
+      99
+    ],
+    "Smithing": [
+      99,
+      99
+    ],
+    "Mining": [
+      99,
+      99
+    ],
+    "Herblore": [
+      99,
+      99
+    ],
+    "Agility": [
+      99,
+      99
+    ],
+    "Thieving": [
+      99,
+      99
+    ],
+    "Slayer": [
+      99,
+      99
+    ],
+    "Farming": [
+      99,
+      99
+    ],
+    "Runecraft": [
+      99,
+      99
+    ],
+    "Hunter": [
+      99,
+      99
+    ],
+    "Construction": [
+      99,
+      99
+    ],
+    "Sailing": [
+      99,
+      99
+    ]
+  },
+  "recent_menu_clicks": [
+    {
+      "tick": 131,
+      "time": "2026-12-13T05:47:35.715552500Z",
+      "option": "Walk here",
+      "target": "",
+      "action": "WALK",
+      "id": 0,
+      "param0": 682,
+      "param1": 366
+    },
+    {
+      "tick": 131,
+      "time": "2026-12-13T05:47:35.831729800Z",
+      "option": "Walk here",
+      "target": "",
+      "action": "WALK",
+      "id": 0,
+      "param0": 682,
+      "param1": 366
+    },
+    {
+      "tick": 132,
+      "time": "2026-12-13T05:47:36.714201800Z",
+      "option": "Walk here",
+      "target": "",
+      "action": "WALK",
+      "id": 0,
+      "param0": 697,
+      "param1": 289
+    },
+    {
+      "tick": 132,
+      "time": "2026-12-13T05:47:36.886011400Z",
+      "option": "Walk here",
+      "target": "",
+      "action": "WALK",
+      "id": 0,
+      "param0": 698,
+      "param1": 289
+    },
+    {
+      "tick": 135,
+      "time": "2026-12-13T05:47:38.828404500Z",
+      "option": "Floating World Map",
+      "target": "",
+      "action": "CC_OP",
+      "id": 2,
+      "param0": -1,
+      "param1": 10485815
+    },
+    {
+      "tick": 139,
+      "time": "2026-12-13T05:47:40.765790400Z",
+      "option": "Cancel",
+      "target": "",
+      "action": "CANCEL",
+      "id": 0,
+      "param0": 0,
+      "param1": 0
+    },
+    {
+      "tick": 143,
+      "time": "2026-12-13T05:47:43.069993500Z",
+      "option": "Cancel",
+      "target": "",
+      "action": "CANCEL",
+      "id": 0,
+      "param0": 0,
+      "param1": 0
+    },
+    {
+      "tick": 146,
+      "time": "2026-12-13T05:47:45.522186100Z",
+      "option": "Cancel",
+      "target": "",
+      "action": "CANCEL",
+      "id": 0,
+      "param0": 0,
+      "param1": 0
+    },
+    {
+      "tick": 156,
+      "time": "2026-12-13T05:47:51.361863Z",
+      "option": "Search",
+      "target": "",
+      "action": "CC_OP",
+      "id": 1,
+      "param0": 0,
+      "param1": 38993945
+    },
+    {
+      "tick": 166,
+      "time": "2026-12-13T05:47:57.312361600Z",
+      "option": "Cancel",
+      "target": "",
+      "action": "CANCEL",
+      "id": 0,
+      "param0": 0,
+      "param1": 0
+    },
+    {
+      "tick": 169,
+      "time": "2026-12-13T05:47:59.060376800Z",
+      "option": "Cancel",
+      "target": "",
+      "action": "CANCEL",
+      "id": 0,
+      "param0": 0,
+      "param1": 0
+    },
+    {
+      "tick": 169,
+      "time": "2026-12-13T05:47:59.200823300Z",
+      "option": "Cancel",
+      "target": "",
+      "action": "CANCEL",
+      "id": 0,
+      "param0": 0,
+      "param1": 0
+    },
+    {
+      "tick": 171,
+      "time": "2026-12-13T05:48:00.503317900Z",
+      "option": "Close",
+      "target": "",
+      "action": "CC_OP",
+      "id": 1,
+      "param0": -1,
+      "param1": 38993958
+    },
+    {
+      "tick": 178,
+      "time": "2026-12-13T05:48:04.499740100Z",
+      "option": "Walk here",
+      "target": "",
+      "action": "WALK",
+      "id": 0,
+      "param0": 564,
+      "param1": 305
+    }
+  ],
+  "recent_chat": [
+    {
+      "tick": 0,
+      "time": "2026-12-13T05:46:06.041286700Z",
+      "type": "WELCOME",
+      "message": "Welcome to OpenRune."
+    },
+    {
+      "tick": 0,
+      "time": "2026-12-13T05:46:06.047193900Z",
+      "type": "DIDYOUKNOW",
+      "message": "Did you know? Boats can be stored in boat bottles, letting you carry them from one port to another."
+    }
+  ],
+  "recent_var_changes": [
+    {
+      "tick": 168,
+      "time": "2026-12-13T05:47:58.759847200Z",
+      "varp": 3079,
+      "value": 64712
+    },
+    {
+      "tick": 169,
+      "time": "2026-12-13T05:47:59.400846600Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 361
+    },
+    {
+      "tick": 169,
+      "time": "2026-12-13T05:47:59.400846600Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 59
+    },
+    {
+      "tick": 169,
+      "time": "2026-12-13T05:47:59.400846600Z",
+      "varp": 3079,
+      "value": 64713
+    },
+    {
+      "tick": 170,
+      "time": "2026-12-13T05:48:00.053081100Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 979
+    },
+    {
+      "tick": 170,
+      "time": "2026-12-13T05:48:00.053081100Z",
+      "varp": 3079,
+      "value": 64714
+    },
+    {
+      "tick": 171,
+      "time": "2026-12-13T05:48:00.618914400Z",
+      "varp": 3078,
+      "value": 29952348
+    },
+    {
+      "tick": 171,
+      "time": "2026-12-13T05:48:00.618914400Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 591
+    },
+    {
+      "tick": 171,
+      "time": "2026-12-13T05:48:00.618914400Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 0
+    },
+    {
+      "tick": 171,
+      "time": "2026-12-13T05:48:00.618914400Z",
+      "varp": 3079,
+      "value": 64715
+    },
+    {
+      "tick": 172,
+      "time": "2026-12-13T05:48:01.220227800Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 189
+    },
+    {
+      "tick": 172,
+      "time": "2026-12-13T05:48:01.220227800Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 1
+    },
+    {
+      "tick": 172,
+      "time": "2026-12-13T05:48:01.220227800Z",
+      "varp": 3079,
+      "value": 64716
+    },
+    {
+      "tick": 173,
+      "time": "2026-12-13T05:48:01.819993500Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 803
+    },
+    {
+      "tick": 173,
+      "time": "2026-12-13T05:48:01.819993500Z",
+      "varp": 3079,
+      "value": 64717
+    },
+    {
+      "tick": 174,
+      "time": "2026-12-13T05:48:02.443359500Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 417
+    },
+    {
+      "tick": 174,
+      "time": "2026-12-13T05:48:02.443359500Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 2
+    },
+    {
+      "tick": 174,
+      "time": "2026-12-13T05:48:02.443359500Z",
+      "varp": 3079,
+      "value": 64718
+    },
+    {
+      "tick": 175,
+      "time": "2026-12-13T05:48:03.047223600Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 12
+    },
+    {
+      "tick": 175,
+      "time": "2026-12-13T05:48:03.047223600Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 3
+    },
+    {
+      "tick": 175,
+      "time": "2026-12-13T05:48:03.047223600Z",
+      "varp": 3079,
+      "value": 64719
+    },
+    {
+      "tick": 176,
+      "time": "2026-12-13T05:48:03.641724100Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 622
+    },
+    {
+      "tick": 176,
+      "time": "2026-12-13T05:48:03.641724100Z",
+      "varp": 3079,
+      "value": 64720
+    },
+    {
+      "tick": 177,
+      "time": "2026-12-13T05:48:04.259838200Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 241
+    },
+    {
+      "tick": 177,
+      "time": "2026-12-13T05:48:04.259838200Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 4
+    },
+    {
+      "tick": 177,
+      "time": "2026-12-13T05:48:04.259838200Z",
+      "varp": 3079,
+      "value": 64721
+    },
+    {
+      "tick": 178,
+      "time": "2026-12-13T05:48:04.859126Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 836
+    },
+    {
+      "tick": 178,
+      "time": "2026-12-13T05:48:04.859126Z",
+      "varp": 3079,
+      "value": 64722
+    },
+    {
+      "tick": 179,
+      "time": "2026-12-13T05:48:05.458823500Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 439
+    },
+    {
+      "tick": 179,
+      "time": "2026-12-13T05:48:05.458823500Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 5
+    },
+    {
+      "tick": 179,
+      "time": "2026-12-13T05:48:05.458823500Z",
+      "varp": 3079,
+      "value": 64723
+    },
+    {
+      "tick": 180,
+      "time": "2026-12-13T05:48:06.058910400Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 47
+    },
+    {
+      "tick": 180,
+      "time": "2026-12-13T05:48:06.058910400Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 6
+    },
+    {
+      "tick": 180,
+      "time": "2026-12-13T05:48:06.058910400Z",
+      "varp": 3079,
+      "value": 64724
+    },
+    {
+      "tick": 181,
+      "time": "2026-12-13T05:48:06.700225600Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 658
+    },
+    {
+      "tick": 181,
+      "time": "2026-12-13T05:48:06.700225600Z",
+      "varp": 3079,
+      "value": 64725
+    },
+    {
+      "tick": 182,
+      "time": "2026-12-13T05:48:07.300023900Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 275
+    },
+    {
+      "tick": 182,
+      "time": "2026-12-13T05:48:07.300023900Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 7
+    },
+    {
+      "tick": 182,
+      "time": "2026-12-13T05:48:07.300023900Z",
+      "varp": 3079,
+      "value": 64726
+    },
+    {
+      "tick": 183,
+      "time": "2026-12-13T05:48:07.899285600Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 876
+    },
+    {
+      "tick": 183,
+      "time": "2026-12-13T05:48:07.899285600Z",
+      "varp": 3079,
+      "value": 64727
+    },
+    {
+      "tick": 184,
+      "time": "2026-12-13T05:48:08.498486900Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 485
+    },
+    {
+      "tick": 184,
+      "time": "2026-12-13T05:48:08.498486900Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 8
+    },
+    {
+      "tick": 184,
+      "time": "2026-12-13T05:48:08.498486900Z",
+      "varp": 3079,
+      "value": 64728
+    },
+    {
+      "tick": 185,
+      "time": "2026-12-13T05:48:09.119292300Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 95
+    },
+    {
+      "tick": 185,
+      "time": "2026-12-13T05:48:09.119292300Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 9
+    },
+    {
+      "tick": 185,
+      "time": "2026-12-13T05:48:09.119292300Z",
+      "varp": 3079,
+      "value": 64729
+    },
+    {
+      "tick": 186,
+      "time": "2026-12-13T05:48:09.741260300Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 710
+    },
+    {
+      "tick": 186,
+      "time": "2026-12-13T05:48:09.741260300Z",
+      "varp": 3079,
+      "value": 64730
+    },
+    {
+      "tick": 187,
+      "time": "2026-12-13T05:48:10.343314Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 322
+    },
+    {
+      "tick": 187,
+      "time": "2026-12-13T05:48:10.343314Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 10
+    },
+    {
+      "tick": 187,
+      "time": "2026-12-13T05:48:10.343314Z",
+      "varp": 3079,
+      "value": 64731
+    },
+    {
+      "tick": 188,
+      "time": "2026-12-13T05:48:10.941141300Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 921
+    },
+    {
+      "tick": 188,
+      "time": "2026-12-13T05:48:10.942145500Z",
+      "varp": 3079,
+      "value": 64732
+    },
+    {
+      "tick": 189,
+      "time": "2026-12-13T05:48:11.559341600Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 531
+    },
+    {
+      "tick": 189,
+      "time": "2026-12-13T05:48:11.559341600Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 11
+    },
+    {
+      "tick": 189,
+      "time": "2026-12-13T05:48:11.559341600Z",
+      "varp": 3079,
+      "value": 64733
+    },
+    {
+      "tick": 190,
+      "time": "2026-12-13T05:48:12.159365900Z",
+      "varbit": 12391,
+      "varp": 3077,
+      "value": 141
+    },
+    {
+      "tick": 190,
+      "time": "2026-12-13T05:48:12.159365900Z",
+      "varbit": 12392,
+      "varp": 3077,
+      "value": 12
+    },
+    {
+      "tick": 190,
+      "time": "2026-12-13T05:48:12.159365900Z",
+      "varp": 3079,
+      "value": 64734
+    }
+  ],
+  "varps_nonzero": {
+    "0": 11,
+    "5": 10,
+    "10": 8,
+    "11": 5,
+    "14": 7,
+    "17": 14,
+    "19": 1,
+    "20": 8519680,
+    "21": 67141640,
+    "25": 2,
+    "26": 80,
+    "29": 2,
+    "30": 80,
+    "31": 100,
+    "32": 3,
+    "46": 1,
+    "60": 3,
+    "62": 6,
+    "63": 6,
+    "65": 10,
+    "67": 3,
+    "68": 16,
+    "71": 4,
+    "76": 6,
+    "80": 4,
+    "101": 354,
+    "107": 5,
+    "111": 9,
+    "112": 7,
+    "116": 15,
+    "122": 7,
+    "130": 4,
+    "131": 9,
+    "139": 75,
+    "143": 72440,
+    "144": 100,
+    "147": 6,
+    "148": 11,
+    "150": 160,
+    "159": 12,
+    "160": 2,
+    "161": 11,
+    "165": 29,
+    "168": 100,
+    "169": 100,
+    "173": 1,
+    "175": 12,
+    "176": 10,
+    "178": 3,
+    "179": 21,
+    "180": 6,
+    "188": 15,
+    "192": 2,
+    "197": 30,
+    "200": 5,
+    "212": 13,
+    "222": 3,
+    "223": 9,
+    "226": 7,
+    "267": 8,
+    "273": 110,
+    "281": 671,
+    "284": 60001,
+    "287": 1,
+    "293": 65,
+    "300": 1000,
+    "302": 60,
+    "307": 110,
+    "314": 80,
+    "317": 50,
+    "320": 6,
+    "328": 15,
+    "335": 110,
+    "339": 85,
+    "347": 10,
+    "351": 10,
+    "359": 100,
+    "365": 9,
+    "382": 11,
+    "385": 45,
+    "387": 105,
+    "393": 6815744,
+    "402": 6,
+    "408": -2147483648,
+    "416": 285,
+    "423": 70,
+    "427": 160005,
+    "433": 110,
+    "435": 28,
+    "437": 10,
+    "440": 15,
+    "445": 26,
+    "449": 2,
+    "455": 14,
+    "465": 11,
+    "482": 50,
+    "492": 4,
+    "496": 2,
+    "517": 9,
+    "520": 196608,
+    "521": 140,
+    "553": 60,
+    "568": 70,
+    "571": 11,
+    "574": 60,
+    "597": 3,
+    "600": 19,
+    "602": 125,
+    "604": 4,
+    "607": 127,
+    "616": 60,
+    "622": 80,
+    "635": 160,
+    "641": 70,
+    "655": 140,
+    "671": 90,
+    "678": 5,
+    "679": 20480,
+    "680": 5,
+    "681": 60,
+    "683": 20590,
+    "684": 10487120,
+    "685": 50,
+    "695": -1073741824,
+    "705": 430,
+    "709": 13,
+    "714": 4,
+    "723": 200,
+    "730": 30,
+    "738": 1,
+    "794": 13,
+    "810": 90,
+    "823": 190,
+    "844": 60,
+    "869": 320,
+    "872": 100,
+    "874": 14,
+    "896": 11,
+    "904": 200278370,
+    "905": 320,
+    "912": 200,
+    "934": 40,
+    "939": 240,
+    "964": 130,
+    "967": 3,
+    "968": 135,
+    "970": 340,
+    "976": 30,
+    "977": 18,
+    "980": 130,
+    "992": 150,
+    "994": 80,
+    "997": 11,
+    "1003": 28,
+    "1016": 60,
+    "1021": 268435456,
+    "1022": 1,
+    "1049": 90,
+    "1052": -2147483648,
+    "1053": -2147483648,
+    "1054": 11776,
+    "1055": -2130303744,
+    "1069": 1,
+    "1105": 2113929216,
+    "1107": 1,
+    "1141": 48,
+    "1224": -1975088063,
+    "1225": 379887846,
+    "1226": 33554444,
+    "1227": -4194252,
+    "1306": 2,
+    "1339": 195,
+    "1348": -2147453648,
+    "1418": 3,
+    "1429": 30720,
+    "1504": 1,
+    "1535": 135,
+    "1566": 7,
+    "1575": 8388608,
+    "1598": 805306368,
+    "1630": 50,
+    "1632": 524288,
+    "1633": 2862080,
+    "1666": 16,
+    "1671": 11,
+    "1672": 16397,
+    "1675": 8192,
+    "1677": 60,
+    "1685": 215,
+    "1729": 17,
+    "1736": 165,
+    "1737": -2147483648,
+    "1785": 200,
+    "1795": 1067072,
+    "2066": 11,
+    "2071": 14,
+    "2111": 16777224,
+    "2231": 786432,
+    "2305": 200,
+    "2595": 130,
+    "2712": 138,
+    "2748": 40,
+    "2768": 1024,
+    "2851": 34,
+    "2854": 8,
+    "2855": 3840,
+    "2856": 229377,
+    "2920": 1310911,
+    "2943": 1,
+    "2944": 1738,
+    "2951": 120,
+    "3055": 22016,
+    "3063": 150,
+    "3074": -1979711488,
+    "3075": 458754,
+    "3077": 12429,
+    "3078": 29952348,
+    "3079": 64734,
+    "3109": -2147318523,
+    "3144": -1073741824,
+    "3154": 268455936,
+    "3189": 1,
+    "3190": -2144861820,
+    "3264": 10,
+    "3355": 56,
+    "3357": 2,
+    "3403": 2726,
+    "3405": 130,
+    "3408": 5131,
+    "3416": 1638727,
+    "3417": 53088960,
+    "3419": 280,
+    "3421": 108,
+    "3428": 2756702,
+    "3537": 19,
+    "3539": 1111621632,
+    "3551": -1,
+    "3552": 134217744,
+    "3603": -1,
+    "3713": 56,
+    "3742": 90,
+    "3786": 118,
+    "3795": 100827218,
+    "3796": 100,
+    "3800": 10000000,
+    "3801": 1000000,
+    "3802": 100000,
+    "3803": 20000,
+    "3804": 1000,
+    "3869": 1,
+    "3870": -1,
+    "3874": -1,
+    "3894": 10,
+    "3953": 37,
+    "3992": 50,
+    "4075": 24,
+    "4076": 50,
+    "4086": 40,
+    "4092": 900,
+    "4093": 56,
+    "4144": 36,
+    "4151": 12,
+    "4152": 32,
+    "4386": 76,
+    "4399": 26,
+    "4400": 38,
+    "4401": 50,
+    "4498": 60,
+    "4504": 56725590,
+    "4505": 354715094,
+    "4506": 19170776,
+    "4507": 405073990,
+    "4612": 1,
+    "4623": 31732,
+    "4624": 9052,
+    "4625": -1,
+    "4626": -1,
+    "4627": -1,
+    "4628": -1,
+    "4629": -1,
+    "4630": -1,
+    "4631": -1,
+    "4632": -1,
+    "4633": -1,
+    "4634": -1,
+    "4635": -1,
+    "4636": -1,
+    "4637": -1,
+    "4638": -1,
+    "4639": -1,
+    "4640": -1,
+    "4641": -1,
+    "4642": -1,
+    "4643": -1,
+    "4644": -1,
+    "4645": -1,
+    "4646": -1,
+    "4720": -1,
+    "4734": 24,
+    "4737": 68,
+    "4748": 30,
+    "4758": 100,
+    "4849": -1944059904,
+    "4850": 1000,
+    "4944": 64,
+    "4956": 45,
+    "4959": 50,
+    "4960": 35,
+    "4961": 44,
+    "4962": 42,
+    "4985": -1,
+    "4989": 536870953,
+    "4993": 120,
+    "4998": 1,
+    "5003": 1,
+    "5005": -1,
+    "5016": 2049,
+    "5018": 134217728,
+    "5024": 4718592,
+    "5036": 4,
+    "5037": 5,
+    "5058": 1,
+    "5059": 1048576,
+    "5060": 2048,
+    "5061": 16384,
+    "5063": 4180419,
+    "5064": 2849792,
+    "5065": 139224678,
+    "5066": 50988807,
+    "5067": 459019,
+    "5068": 285212672,
+    "5117": -1,
+    "5118": 42,
+    "5119": 16,
+    "5190": -1,
+    "5195": 130944,
+    "5196": 548,
+    "5197": 17,
+    "5202": 4,
+    "5204": 963,
+    "5205": 4032,
+    "5396": 90439680,
+    "5397": 90441060,
+    "5412": 22,
+    "5459": 2,
+    "5461": 4194304,
+    "5618": 178,
+    "5715": 20,
+    "5739": 63,
+    "5742": 120,
+    "5920": 8,
+    "6240": 32,
+    "6242": 48,
+    "6248": 55,
+    "6250": 24,
+    "6251": 60,
+    "6253": 2,
+    "6254": 30
+  },
+  "surrounding_context": {
+    "visible_npcs": [
+      {
+        "type": "NPC",
+        "index": 9154,
+        "id": 16306,
+        "name": "Mad Angel",
+        "combat_level": 588,
+        "size": 3,
+        "actions": [
+          "Wake"
+        ],
+        "world_point": [
+          2529,
+          2214,
+          0
+        ],
+        "scene": [
+          43,
+          47
+        ],
+        "worldview": 0,
+        "animation": -1,
+        "pose_animation": 1991,
+        "orientation": 512,
+        "distance": 10,
+        "screen_bounds": [
+          680,
+          96,
+          60,
+          79
+        ]
+      }
+    ],
+    "visible_players": [
+      {
+        "type": "PLAYER",
+        "name": "joe",
+        "is_local": true,
+        "combat_level": 126,
+        "worn_item_ids": {},
+        "world_point": [
+          2539,
+          2215,
+          0
+        ],
+        "scene": [
+          51,
+          47
+        ],
+        "worldview": 0,
+        "animation": -1,
+        "pose_animation": 808,
+        "orientation": 256,
+        "distance": 0,
+        "screen_bounds": [
+          538,
+          311,
+          21,
+          42
+        ]
+      }
+    ],
+    "visible_ground_items": [],
+    "visible_objects": [
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 42622,
+        "name": "null",
+        "world_point": [
+          2538,
+          2214,
+          0
+        ],
+        "scene": [
+          50,
+          46
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 0,
+        "loc_shape": 10,
+        "loc_rotation": 0,
+        "distance": 1,
+        "screen_bounds": [
+          516,
+          285,
+          48,
+          38
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 62252,
+        "name": "null",
+        "world_point": [
+          2538,
+          2214,
+          0
+        ],
+        "scene": [
+          50,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 4,
+        "loc_rotation": 2,
+        "distance": 1,
+        "screen_bounds": [
+          522,
+          270,
+          25,
+          32
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48869,
+        "name": "null",
+        "world_point": [
+          2538,
+          2214,
+          0
+        ],
+        "scene": [
+          50,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 1,
+        "screen_bounds": [
+          521,
+          280,
+          41,
+          34
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62250,
+        "name": "Church pew",
+        "actions": [
+          "Climb"
+        ],
+        "world_point": [
+          2538,
+          2215,
+          0
+        ],
+        "scene": [
+          50,
+          48
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          2
+        ],
+        "orientation": 512,
+        "loc_shape": 10,
+        "loc_rotation": 1,
+        "distance": 1,
+        "screen_bounds": [
+          546,
+          297,
+          80,
+          63
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2539,
+          2214,
+          0
+        ],
+        "scene": [
+          51,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 2,
+        "loc_rotation": 0,
+        "distance": 1,
+        "screen_bounds": [
+          506,
+          264,
+          39,
+          82
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48873,
+        "name": "null",
+        "world_point": [
+          2539,
+          2214,
+          0
+        ],
+        "scene": [
+          51,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 1,
+        "screen_bounds": [
+          494,
+          302,
+          51,
+          45
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3709,
+        "name": "null",
+        "world_point": [
+          2539,
+          2216,
+          0
+        ],
+        "scene": [
+          51,
+          48
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 1,
+        "screen_bounds": [
+          562,
+          351,
+          36,
+          30
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48871,
+        "name": "null",
+        "world_point": [
+          2540,
+          2214,
+          0
+        ],
+        "scene": [
+          52,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 1,
+        "screen_bounds": [
+          471,
+          327,
+          51,
+          48
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48871,
+        "name": "null",
+        "world_point": [
+          2537,
+          2213,
+          0
+        ],
+        "scene": [
+          49,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          510,
+          237,
+          48,
+          42
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48868,
+        "name": "null",
+        "world_point": [
+          2537,
+          2214,
+          0
+        ],
+        "scene": [
+          49,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          540,
+          254,
+          44,
+          43
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48868,
+        "name": "null",
+        "world_point": [
+          2537,
+          2217,
+          0
+        ],
+        "scene": [
+          49,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          627,
+          308,
+          45,
+          45
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62248,
+        "name": "Church pew",
+        "world_point": [
+          2538,
+          2213,
+          0
+        ],
+        "scene": [
+          50,
+          45
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 512,
+        "loc_shape": 10,
+        "loc_rotation": 1,
+        "distance": 2,
+        "screen_bounds": [
+          478,
+          244,
+          72,
+          68
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48872,
+        "name": "null",
+        "world_point": [
+          2538,
+          2213,
+          0
+        ],
+        "scene": [
+          50,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          501,
+          260,
+          34,
+          41
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 62252,
+        "name": "null",
+        "world_point": [
+          2538,
+          2217,
+          0
+        ],
+        "scene": [
+          50,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 4,
+        "loc_rotation": 2,
+        "distance": 2,
+        "screen_bounds": [
+          615,
+          333,
+          27,
+          31
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48869,
+        "name": "null",
+        "world_point": [
+          2538,
+          2217,
+          0
+        ],
+        "scene": [
+          50,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          609,
+          336,
+          43,
+          37
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 24334,
+        "name": "null",
+        "world_point": [
+          2539,
+          2213,
+          0
+        ],
+        "scene": [
+          51,
+          45
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1280,
+        "loc_shape": 11,
+        "loc_rotation": 2,
+        "distance": 2,
+        "screen_bounds": [
+          474,
+          278,
+          34,
+          44
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2539,
+          2213,
+          0
+        ],
+        "scene": [
+          51,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          475,
+          243,
+          41,
+          68
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48876,
+        "name": "null",
+        "world_point": [
+          2539,
+          2213,
+          0
+        ],
+        "scene": [
+          51,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          470,
+          285,
+          47,
+          42
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 40729,
+        "name": "Stool",
+        "world_point": [
+          2539,
+          2217,
+          0
+        ],
+        "scene": [
+          51,
+          49
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1024,
+        "loc_shape": 10,
+        "loc_rotation": 2,
+        "distance": 2,
+        "screen_bounds": [
+          594,
+          363,
+          29,
+          35
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2539,
+          2217,
+          0
+        ],
+        "scene": [
+          51,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 2,
+        "loc_rotation": 3,
+        "distance": 2,
+        "screen_bounds": [
+          582,
+          326,
+          63,
+          70
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48870,
+        "name": "null",
+        "world_point": [
+          2539,
+          2217,
+          0
+        ],
+        "scene": [
+          51,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          583,
+          360,
+          37,
+          43
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48868,
+        "name": "null",
+        "world_point": [
+          2540,
+          2217,
+          0
+        ],
+        "scene": [
+          52,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          563,
+          387,
+          48,
+          53
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62254,
+        "name": "Staircase",
+        "actions": [
+          "Climb-down"
+        ],
+        "world_point": [
+          2541,
+          2213,
+          0
+        ],
+        "scene": [
+          53,
+          45
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "distance": 2,
+        "screen_bounds": [
+          394,
+          289,
+          96,
+          89
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62228,
+        "name": "null",
+        "world_point": [
+          2541,
+          2213,
+          0
+        ],
+        "scene": [
+          53,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 2,
+        "distance": 2,
+        "screen_bounds": [
+          402,
+          318,
+          54,
+          64
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 14108,
+        "name": "null",
+        "world_point": [
+          2541,
+          2213,
+          0
+        ],
+        "scene": [
+          53,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          419,
+          334,
+          53,
+          47
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2541,
+          2214,
+          0
+        ],
+        "scene": [
+          53,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 2,
+        "loc_rotation": 1,
+        "distance": 2,
+        "screen_bounds": [
+          434,
+          334,
+          65,
+          69
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48872,
+        "name": "null",
+        "world_point": [
+          2541,
+          2214,
+          0
+        ],
+        "scene": [
+          53,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          460,
+          353,
+          37,
+          48
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62368,
+        "name": "Cathedral door",
+        "actions": [
+          "Open"
+        ],
+        "world_point": [
+          2541,
+          2215,
+          0
+        ],
+        "scene": [
+          53,
+          47
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 2,
+        "distance": 2,
+        "screen_bounds": [
+          466,
+          361,
+          51,
+          64
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62369,
+        "name": "Cathedral door",
+        "actions": [
+          "Open"
+        ],
+        "world_point": [
+          2541,
+          2216,
+          0
+        ],
+        "scene": [
+          53,
+          48
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 2,
+        "distance": 2,
+        "screen_bounds": [
+          500,
+          385,
+          47,
+          63
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3709,
+        "name": "null",
+        "world_point": [
+          2541,
+          2216,
+          0
+        ],
+        "scene": [
+          53,
+          48
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 2,
+        "screen_bounds": [
+          516,
+          407,
+          37,
+          34
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 42621,
+        "name": "null",
+        "world_point": [
+          2541,
+          2217,
+          0
+        ],
+        "scene": [
+          53,
+          49
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1792,
+        "loc_shape": 11,
+        "loc_rotation": 3,
+        "distance": 2,
+        "screen_bounds": [
+          543,
+          430,
+          46,
+          40
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2541,
+          2217,
+          0
+        ],
+        "scene": [
+          53,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 2,
+        "loc_rotation": 2,
+        "distance": 2,
+        "screen_bounds": [
+          535,
+          388,
+          45,
+          83
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48869,
+        "name": "null",
+        "world_point": [
+          2541,
+          2217,
+          0
+        ],
+        "scene": [
+          53,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 2,
+        "screen_bounds": [
+          543,
+          420,
+          44,
+          40
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48876,
+        "name": "null",
+        "world_point": [
+          2536,
+          2212,
+          0
+        ],
+        "scene": [
+          48,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          509,
+          203,
+          43,
+          34
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48873,
+        "name": "null",
+        "world_point": [
+          2536,
+          2213,
+          0
+        ],
+        "scene": [
+          48,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          531,
+          215,
+          47,
+          40
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48870,
+        "name": "null",
+        "world_point": [
+          2536,
+          2214,
+          0
+        ],
+        "scene": [
+          48,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          558,
+          232,
+          35,
+          36
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3709,
+        "name": "null",
+        "world_point": [
+          2536,
+          2215,
+          0
+        ],
+        "scene": [
+          48,
+          47
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 3,
+        "distance": 3,
+        "screen_bounds": [
+          593,
+          255,
+          31,
+          29
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48870,
+        "name": "null",
+        "world_point": [
+          2536,
+          2217,
+          0
+        ],
+        "scene": [
+          48,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          644,
+          283,
+          35,
+          39
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48876,
+        "name": "null",
+        "world_point": [
+          2536,
+          2218,
+          0
+        ],
+        "scene": [
+          48,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          679,
+          304,
+          46,
+          44
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48874,
+        "name": "null",
+        "world_point": [
+          2537,
+          2212,
+          0
+        ],
+        "scene": [
+          49,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          485,
+          221,
+          46,
+          40
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48874,
+        "name": "null",
+        "world_point": [
+          2537,
+          2218,
+          0
+        ],
+        "scene": [
+          49,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          655,
+          328,
+          51,
+          47
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 42621,
+        "name": "null",
+        "world_point": [
+          2538,
+          2212,
+          0
+        ],
+        "scene": [
+          50,
+          44
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 768,
+        "loc_shape": 11,
+        "loc_rotation": 1,
+        "distance": 3,
+        "screen_bounds": [
+          467,
+          221,
+          40,
+          54
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2538,
+          2212,
+          0
+        ],
+        "scene": [
+          50,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 1,
+        "loc_rotation": 2,
+        "distance": 3,
+        "screen_bounds": [
+          454,
+          217,
+          18,
+          55
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48875,
+        "name": "null",
+        "world_point": [
+          2538,
+          2212,
+          0
+        ],
+        "scene": [
+          50,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          465,
+          245,
+          45,
+          37
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62249,
+        "name": "Church pew",
+        "world_point": [
+          2538,
+          2218,
+          0
+        ],
+        "scene": [
+          50,
+          50
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 512,
+        "loc_shape": 10,
+        "loc_rotation": 1,
+        "distance": 3,
+        "screen_bounds": [
+          621,
+          336,
+          79,
+          74
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48875,
+        "name": "null",
+        "world_point": [
+          2538,
+          2218,
+          0
+        ],
+        "scene": [
+          50,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          638,
+          356,
+          49,
+          43
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 11486,
+        "name": "Crates",
+        "actions": [
+          "Search"
+        ],
+        "world_point": [
+          2539,
+          2212,
+          0
+        ],
+        "scene": [
+          51,
+          44
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 512,
+        "loc_shape": 10,
+        "loc_rotation": 1,
+        "distance": 3,
+        "screen_bounds": [
+          438,
+          243,
+          45,
+          60
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2539,
+          2212,
+          0
+        ],
+        "scene": [
+          51,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 2,
+        "loc_rotation": 3,
+        "distance": 3,
+        "screen_bounds": [
+          428,
+          225,
+          61,
+          73
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48870,
+        "name": "null",
+        "world_point": [
+          2539,
+          2212,
+          0
+        ],
+        "scene": [
+          51,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          441,
+          266,
+          36,
+          38
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62253,
+        "name": "Stand",
+        "world_point": [
+          2539,
+          2218,
+          0
+        ],
+        "scene": [
+          51,
+          50
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "animation": 5906,
+        "distance": 3,
+        "screen_bounds": [
+          621,
+          365,
+          51,
+          58
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2539,
+          2218,
+          0
+        ],
+        "scene": [
+          51,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          628,
+          350,
+          53,
+          61
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48876,
+        "name": "null",
+        "world_point": [
+          2539,
+          2218,
+          0
+        ],
+        "scene": [
+          51,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          618,
+          384,
+          49,
+          47
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62426,
+        "name": "null",
+        "world_point": [
+          2540,
+          2212,
+          0
+        ],
+        "scene": [
+          53,
+          45
+        ],
+        "worldview": 0,
+        "size": [
+          2,
+          2
+        ],
+        "orientation": 0,
+        "loc_shape": 10,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          391,
+          288,
+          108,
+          119
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2540,
+          2212,
+          0
+        ],
+        "scene": [
+          52,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 3,
+        "distance": 3,
+        "screen_bounds": [
+          402,
+          251,
+          47,
+          71
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 62252,
+        "name": "null",
+        "world_point": [
+          2540,
+          2212,
+          0
+        ],
+        "scene": [
+          52,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 5,
+        "loc_rotation": 3,
+        "distance": 3,
+        "screen_bounds": [
+          416,
+          269,
+          26,
+          31
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48874,
+        "name": "null",
+        "world_point": [
+          2540,
+          2218,
+          0
+        ],
+        "scene": [
+          52,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          592,
+          411,
+          54,
+          52
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2541,
+          2212,
+          0
+        ],
+        "scene": [
+          53,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 2,
+        "loc_rotation": 2,
+        "distance": 3,
+        "screen_bounds": [
+          374,
+          277,
+          54,
+          84
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 22131,
+        "name": "Bookcase",
+        "world_point": [
+          2541,
+          2218,
+          0
+        ],
+        "scene": [
+          53,
+          50
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1024,
+        "loc_shape": 10,
+        "loc_rotation": 2,
+        "distance": 3,
+        "screen_bounds": [
+          570,
+          434,
+          52,
+          58
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62228,
+        "name": "null",
+        "world_point": [
+          2541,
+          2218,
+          0
+        ],
+        "scene": [
+          53,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 2,
+        "distance": 3,
+        "screen_bounds": [
+          567,
+          439,
+          51,
+          58
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48875,
+        "name": "null",
+        "world_point": [
+          2541,
+          2218,
+          0
+        ],
+        "scene": [
+          53,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 3,
+        "screen_bounds": [
+          572,
+          443,
+          52,
+          47
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16824,
+        "name": "null",
+        "world_point": [
+          2542,
+          2212,
+          0
+        ],
+        "scene": [
+          54,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 3,
+        "screen_bounds": [
+          369,
+          334,
+          42,
+          36
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16825,
+        "name": "null",
+        "world_point": [
+          2542,
+          2213,
+          0
+        ],
+        "scene": [
+          54,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 3,
+        "screen_bounds": [
+          394,
+          356,
+          51,
+          50
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 17324,
+        "name": "null",
+        "world_point": [
+          2542,
+          2214,
+          0
+        ],
+        "scene": [
+          54,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 4,
+        "loc_rotation": 0,
+        "animation": 4595,
+        "distance": 3,
+        "screen_bounds": [
+          436,
+          356,
+          34,
+          60
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 17324,
+        "name": "null",
+        "world_point": [
+          2542,
+          2217,
+          0
+        ],
+        "scene": [
+          54,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 4,
+        "loc_rotation": 0,
+        "animation": 4595,
+        "distance": 3,
+        "screen_bounds": [
+          528,
+          430,
+          35,
+          55
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16824,
+        "name": "null",
+        "world_point": [
+          2542,
+          2218,
+          0
+        ],
+        "scene": [
+          54,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 3,
+        "screen_bounds": [
+          550,
+          467,
+          44,
+          41
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48869,
+        "name": "null",
+        "world_point": [
+          2535,
+          2211,
+          0
+        ],
+        "scene": [
+          47,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          505,
+          168,
+          38,
+          27
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48875,
+        "name": "null",
+        "world_point": [
+          2535,
+          2212,
+          0
+        ],
+        "scene": [
+          47,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          529,
+          181,
+          43,
+          34
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48872,
+        "name": "null",
+        "world_point": [
+          2535,
+          2213,
+          0
+        ],
+        "scene": [
+          47,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          562,
+          194,
+          33,
+          37
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48869,
+        "name": "null",
+        "world_point": [
+          2535,
+          2214,
+          0
+        ],
+        "scene": [
+          47,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          584,
+          213,
+          37,
+          30
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48869,
+        "name": "null",
+        "world_point": [
+          2535,
+          2217,
+          0
+        ],
+        "scene": [
+          47,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          669,
+          263,
+          38,
+          32
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48875,
+        "name": "null",
+        "world_point": [
+          2535,
+          2218,
+          0
+        ],
+        "scene": [
+          47,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          697,
+          279,
+          45,
+          39
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48872,
+        "name": "null",
+        "world_point": [
+          2535,
+          2219,
+          0
+        ],
+        "scene": [
+          47,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          734,
+          295,
+          38,
+          43
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48870,
+        "name": "null",
+        "world_point": [
+          2536,
+          2211,
+          0
+        ],
+        "scene": [
+          48,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          480,
+          184,
+          35,
+          33
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48873,
+        "name": "null",
+        "world_point": [
+          2536,
+          2219,
+          0
+        ],
+        "scene": [
+          48,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          705,
+          321,
+          51,
+          47
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62249,
+        "name": "Church pew",
+        "world_point": [
+          2537,
+          2211,
+          0
+        ],
+        "scene": [
+          49,
+          43
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 768,
+        "loc_shape": 11,
+        "loc_rotation": 1,
+        "distance": 4,
+        "screen_bounds": [
+          460,
+          187,
+          49,
+          70
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2537,
+          2211,
+          0
+        ],
+        "scene": [
+          49,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 1,
+        "loc_rotation": 2,
+        "distance": 4,
+        "screen_bounds": [
+          449,
+          175,
+          19,
+          58
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48868,
+        "name": "null",
+        "world_point": [
+          2537,
+          2211,
+          0
+        ],
+        "scene": [
+          49,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          460,
+          205,
+          44,
+          39
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48871,
+        "name": "null",
+        "world_point": [
+          2537,
+          2219,
+          0
+        ],
+        "scene": [
+          49,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          686,
+          346,
+          53,
+          50
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2538,
+          2211,
+          0
+        ],
+        "scene": [
+          50,
+          43
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1024,
+        "loc_shape": 9,
+        "loc_rotation": 2,
+        "distance": 4,
+        "screen_bounds": [
+          445,
+          182,
+          26,
+          85
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48869,
+        "name": "null",
+        "world_point": [
+          2538,
+          2211,
+          0
+        ],
+        "scene": [
+          50,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          442,
+          230,
+          39,
+          30
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2538,
+          2219,
+          0
+        ],
+        "scene": [
+          50,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 1,
+        "loc_rotation": 1,
+        "distance": 4,
+        "screen_bounds": [
+          691,
+          388,
+          35,
+          36
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48872,
+        "name": "null",
+        "world_point": [
+          2538,
+          2219,
+          0
+        ],
+        "scene": [
+          50,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          678,
+          373,
+          40,
+          50
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16823,
+        "name": "null",
+        "world_point": [
+          2539,
+          2211,
+          0
+        ],
+        "scene": [
+          51,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 4,
+        "screen_bounds": [
+          419,
+          249,
+          39,
+          38
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 42622,
+        "name": "null",
+        "world_point": [
+          2539,
+          2219,
+          0
+        ],
+        "scene": [
+          51,
+          51
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1280,
+        "loc_shape": 11,
+        "loc_rotation": 2,
+        "distance": 4,
+        "screen_bounds": [
+          650,
+          400,
+          60,
+          48
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2539,
+          2219,
+          0
+        ],
+        "scene": [
+          51,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 2,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          660,
+          372,
+          59,
+          83
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 62252,
+        "name": "null",
+        "world_point": [
+          2539,
+          2219,
+          0
+        ],
+        "scene": [
+          51,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 5,
+        "loc_rotation": 1,
+        "distance": 4,
+        "screen_bounds": [
+          677,
+          403,
+          26,
+          31
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48873,
+        "name": "null",
+        "world_point": [
+          2539,
+          2219,
+          0
+        ],
+        "scene": [
+          51,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          646,
+          403,
+          54,
+          52
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16824,
+        "name": "null",
+        "world_point": [
+          2540,
+          2211,
+          0
+        ],
+        "scene": [
+          52,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 4,
+        "screen_bounds": [
+          405,
+          268,
+          36,
+          40
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62378,
+        "name": "Bookcase",
+        "actions": [
+          "Search"
+        ],
+        "world_point": [
+          2540,
+          2219,
+          0
+        ],
+        "scene": [
+          52,
+          51
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 512,
+        "loc_shape": 10,
+        "loc_rotation": 1,
+        "distance": 4,
+        "screen_bounds": [
+          637,
+          421,
+          51,
+          64
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2540,
+          2219,
+          0
+        ],
+        "scene": [
+          52,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 1,
+        "distance": 4,
+        "screen_bounds": [
+          650,
+          423,
+          46,
+          63
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48871,
+        "name": "null",
+        "world_point": [
+          2540,
+          2219,
+          0
+        ],
+        "scene": [
+          52,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          624,
+          431,
+          55,
+          55
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16824,
+        "name": "null",
+        "world_point": [
+          2541,
+          2211,
+          0
+        ],
+        "scene": [
+          53,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 3,
+        "distance": 4,
+        "screen_bounds": [
+          367,
+          304,
+          44,
+          37
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2541,
+          2219,
+          0
+        ],
+        "scene": [
+          53,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 2,
+        "loc_rotation": 1,
+        "distance": 4,
+        "screen_bounds": [
+          601,
+          458,
+          71,
+          63
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 62252,
+        "name": "null",
+        "world_point": [
+          2541,
+          2219,
+          0
+        ],
+        "scene": [
+          53,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 5,
+        "loc_rotation": 1,
+        "distance": 4,
+        "screen_bounds": [
+          631,
+          471,
+          26,
+          30
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48872,
+        "name": "null",
+        "world_point": [
+          2541,
+          2219,
+          0
+        ],
+        "scene": [
+          53,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 4,
+        "screen_bounds": [
+          615,
+          462,
+          41,
+          56
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62204,
+        "name": "null",
+        "world_point": [
+          2542,
+          2211,
+          0
+        ],
+        "scene": [
+          54,
+          43
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "distance": 4,
+        "screen_bounds": [
+          339,
+          317,
+          69,
+          80
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16824,
+        "name": "null",
+        "world_point": [
+          2542,
+          2211,
+          0
+        ],
+        "scene": [
+          54,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 4,
+        "screen_bounds": [
+          355,
+          319,
+          36,
+          40
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16824,
+        "name": "null",
+        "world_point": [
+          2542,
+          2219,
+          0
+        ],
+        "scene": [
+          54,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 4,
+        "screen_bounds": [
+          597,
+          498,
+          41,
+          48
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16823,
+        "name": "null",
+        "world_point": [
+          2543,
+          2212,
+          0
+        ],
+        "scene": [
+          55,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 3,
+        "distance": 4,
+        "screen_bounds": [
+          340,
+          368,
+          43,
+          43
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16823,
+        "name": "null",
+        "world_point": [
+          2543,
+          2217,
+          0
+        ],
+        "scene": [
+          55,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 3,
+        "distance": 4,
+        "screen_bounds": [
+          490,
+          483,
+          44,
+          47
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3708,
+        "name": "null",
+        "world_point": [
+          2543,
+          2219,
+          0
+        ],
+        "scene": [
+          55,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 4,
+        "screen_bounds": [
+          558,
+          536,
+          50,
+          53
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2534,
+          2210,
+          0
+        ],
+        "scene": [
+          46,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 3,
+        "distance": 5,
+        "screen_bounds": [
+          490,
+          82,
+          34,
+          76
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 62252,
+        "name": "null",
+        "world_point": [
+          2534,
+          2210,
+          0
+        ],
+        "scene": [
+          46,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 5,
+        "loc_rotation": 3,
+        "distance": 5,
+        "screen_bounds": [
+          500,
+          100,
+          22,
+          31
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48871,
+        "name": "null",
+        "world_point": [
+          2534,
+          2210,
+          0
+        ],
+        "scene": [
+          46,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          495,
+          131,
+          45,
+          35
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48868,
+        "name": "null",
+        "world_point": [
+          2534,
+          2211,
+          0
+        ],
+        "scene": [
+          46,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          522,
+          146,
+          41,
+          35
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48874,
+        "name": "null",
+        "world_point": [
+          2534,
+          2212,
+          0
+        ],
+        "scene": [
+          46,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          546,
+          161,
+          44,
+          35
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48871,
+        "name": "null",
+        "world_point": [
+          2534,
+          2213,
+          0
+        ],
+        "scene": [
+          46,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          572,
+          174,
+          44,
+          36
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48868,
+        "name": "null",
+        "world_point": [
+          2534,
+          2214,
+          0
+        ],
+        "scene": [
+          46,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          599,
+          189,
+          42,
+          37
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3709,
+        "name": "null",
+        "world_point": [
+          2534,
+          2216,
+          0
+        ],
+        "scene": [
+          46,
+          48
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 5,
+        "screen_bounds": [
+          663,
+          225,
+          31,
+          28
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48868,
+        "name": "null",
+        "world_point": [
+          2534,
+          2217,
+          0
+        ],
+        "scene": [
+          46,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          684,
+          237,
+          42,
+          42
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48874,
+        "name": "null",
+        "world_point": [
+          2534,
+          2218,
+          0
+        ],
+        "scene": [
+          46,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          712,
+          255,
+          46,
+          42
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48871,
+        "name": "null",
+        "world_point": [
+          2534,
+          2219,
+          0
+        ],
+        "scene": [
+          46,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          742,
+          271,
+          48,
+          43
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48868,
+        "name": "null",
+        "world_point": [
+          2534,
+          2220,
+          0
+        ],
+        "scene": [
+          46,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          777,
+          289,
+          42,
+          45
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2535,
+          2210,
+          0
+        ],
+        "scene": [
+          47,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 3,
+        "distance": 5,
+        "screen_bounds": [
+          468,
+          102,
+          36,
+          75
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48872,
+        "name": "null",
+        "world_point": [
+          2535,
+          2210,
+          0
+        ],
+        "scene": [
+          47,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          486,
+          150,
+          33,
+          33
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48869,
+        "name": "null",
+        "world_point": [
+          2535,
+          2220,
+          0
+        ],
+        "scene": [
+          47,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          761,
+          318,
+          40,
+          34
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 42621,
+        "name": "null",
+        "world_point": [
+          2536,
+          2210,
+          0
+        ],
+        "scene": [
+          48,
+          42
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 768,
+        "loc_shape": 11,
+        "loc_rotation": 1,
+        "distance": 5,
+        "screen_bounds": [
+          459,
+          144,
+          38,
+          54
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2536,
+          2210,
+          0
+        ],
+        "scene": [
+          48,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 3,
+        "distance": 5,
+        "screen_bounds": [
+          445,
+          122,
+          40,
+          75
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 62252,
+        "name": "null",
+        "world_point": [
+          2536,
+          2210,
+          0
+        ],
+        "scene": [
+          48,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 5,
+        "loc_rotation": 3,
+        "distance": 5,
+        "screen_bounds": [
+          458,
+          140,
+          23,
+          31
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48873,
+        "name": "null",
+        "world_point": [
+          2536,
+          2210,
+          0
+        ],
+        "scene": [
+          48,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          456,
+          170,
+          45,
+          36
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48870,
+        "name": "null",
+        "world_point": [
+          2536,
+          2220,
+          0
+        ],
+        "scene": [
+          48,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          739,
+          340,
+          34,
+          43
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2537,
+          2210,
+          0
+        ],
+        "scene": [
+          49,
+          42
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1024,
+        "loc_shape": 9,
+        "loc_rotation": 2,
+        "distance": 5,
+        "screen_bounds": [
+          441,
+          143,
+          26,
+          84
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48871,
+        "name": "null",
+        "world_point": [
+          2537,
+          2210,
+          0
+        ],
+        "scene": [
+          49,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          435,
+          190,
+          45,
+          37
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62248,
+        "name": "Church pew",
+        "world_point": [
+          2537,
+          2220,
+          0
+        ],
+        "scene": [
+          49,
+          52
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 256,
+        "loc_shape": 11,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          706,
+          367,
+          84,
+          48
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2537,
+          2220,
+          0
+        ],
+        "scene": [
+          49,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 1,
+        "loc_rotation": 1,
+        "distance": 5,
+        "screen_bounds": [
+          745,
+          380,
+          40,
+          36
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48868,
+        "name": "null",
+        "world_point": [
+          2537,
+          2220,
+          0
+        ],
+        "scene": [
+          49,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          723,
+          366,
+          45,
+          50
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62202,
+        "name": "null",
+        "world_point": [
+          2538,
+          2210,
+          0
+        ],
+        "scene": [
+          50,
+          42
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1024,
+        "loc_shape": 10,
+        "loc_rotation": 2,
+        "distance": 5,
+        "screen_bounds": [
+          408,
+          189,
+          59,
+          101
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16823,
+        "name": "null",
+        "world_point": [
+          2538,
+          2210,
+          0
+        ],
+        "scene": [
+          50,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          415,
+          205,
+          37,
+          36
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2538,
+          2220,
+          0
+        ],
+        "scene": [
+          50,
+          52
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 512,
+        "loc_shape": 9,
+        "loc_rotation": 1,
+        "distance": 5,
+        "screen_bounds": [
+          700,
+          381,
+          79,
+          49
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48869,
+        "name": "null",
+        "world_point": [
+          2538,
+          2220,
+          0
+        ],
+        "scene": [
+          50,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          706,
+          399,
+          43,
+          38
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 62206,
+        "name": "null",
+        "world_point": [
+          2539,
+          2210,
+          0
+        ],
+        "scene": [
+          51,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 5,
+        "screen_bounds": [
+          392,
+          231,
+          56,
+          81
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16824,
+        "name": "null",
+        "world_point": [
+          2539,
+          2220,
+          0
+        ],
+        "scene": [
+          51,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          679,
+          425,
+          43,
+          47
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3708,
+        "name": "null",
+        "world_point": [
+          2540,
+          2210,
+          0
+        ],
+        "scene": [
+          52,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 5,
+        "screen_bounds": [
+          367,
+          257,
+          42,
+          36
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16825,
+        "name": "null",
+        "world_point": [
+          2540,
+          2220,
+          0
+        ],
+        "scene": [
+          52,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          662,
+          453,
+          53,
+          54
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16823,
+        "name": "null",
+        "world_point": [
+          2541,
+          2210,
+          0
+        ],
+        "scene": [
+          53,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          344,
+          276,
+          42,
+          42
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16824,
+        "name": "null",
+        "world_point": [
+          2541,
+          2220,
+          0
+        ],
+        "scene": [
+          53,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          635,
+          490,
+          44,
+          50
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3709,
+        "name": "null",
+        "world_point": [
+          2542,
+          2210,
+          0
+        ],
+        "scene": [
+          54,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 3,
+        "distance": 5,
+        "screen_bounds": [
+          327,
+          317,
+          30,
+          32
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62202,
+        "name": "null",
+        "world_point": [
+          2542,
+          2220,
+          0
+        ],
+        "scene": [
+          54,
+          52
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 0,
+        "loc_shape": 10,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          607,
+          520,
+          70,
+          65
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 62206,
+        "name": "null",
+        "world_point": [
+          2543,
+          2220,
+          0
+        ],
+        "scene": [
+          55,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 5,
+        "screen_bounds": [
+          586,
+          560,
+          60,
+          61
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3708,
+        "name": "null",
+        "world_point": [
+          2544,
+          2211,
+          0
+        ],
+        "scene": [
+          56,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 5,
+        "screen_bounds": [
+          304,
+          388,
+          35,
+          40
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62203,
+        "name": "null",
+        "world_point": [
+          2544,
+          2213,
+          0
+        ],
+        "scene": [
+          56,
+          45
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "distance": 5,
+        "screen_bounds": [
+          335,
+          413,
+          77,
+          76
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62203,
+        "name": "null",
+        "world_point": [
+          2544,
+          2217,
+          0
+        ],
+        "scene": [
+          56,
+          49
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1024,
+        "loc_shape": 10,
+        "loc_rotation": 2,
+        "distance": 5,
+        "screen_bounds": [
+          463,
+          510,
+          56,
+          70
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 62206,
+        "name": "null",
+        "world_point": [
+          2544,
+          2218,
+          0
+        ],
+        "scene": [
+          56,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          496,
+          541,
+          54,
+          62
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16823,
+        "name": "null",
+        "world_point": [
+          2544,
+          2219,
+          0
+        ],
+        "scene": [
+          56,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 3,
+        "distance": 5,
+        "screen_bounds": [
+          532,
+          572,
+          45,
+          52
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62203,
+        "name": "null",
+        "world_point": [
+          2544,
+          2220,
+          0
+        ],
+        "scene": [
+          56,
+          52
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 0,
+        "loc_shape": 10,
+        "loc_rotation": 0,
+        "distance": 5,
+        "screen_bounds": [
+          565,
+          596,
+          56,
+          61
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62202,
+        "name": "null",
+        "world_point": [
+          2533,
+          2209,
+          0
+        ],
+        "scene": [
+          45,
+          41
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 0,
+        "loc_shape": 10,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          491,
+          75,
+          44,
+          107
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3708,
+        "name": "null",
+        "world_point": [
+          2533,
+          2209,
+          0
+        ],
+        "scene": [
+          45,
+          41
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          495,
+          103,
+          35,
+          27
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2533,
+          2210,
+          0
+        ],
+        "scene": [
+          45,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 3,
+        "distance": 6,
+        "screen_bounds": [
+          511,
+          64,
+          31,
+          75
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48873,
+        "name": "null",
+        "world_point": [
+          2533,
+          2210,
+          0
+        ],
+        "scene": [
+          45,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          516,
+          114,
+          41,
+          33
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48870,
+        "name": "null",
+        "world_point": [
+          2533,
+          2211,
+          0
+        ],
+        "scene": [
+          45,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          540,
+          128,
+          32,
+          28
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48876,
+        "name": "null",
+        "world_point": [
+          2533,
+          2212,
+          0
+        ],
+        "scene": [
+          45,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          568,
+          142,
+          39,
+          34
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48873,
+        "name": "null",
+        "world_point": [
+          2533,
+          2213,
+          0
+        ],
+        "scene": [
+          45,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          590,
+          155,
+          44,
+          36
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48870,
+        "name": "null",
+        "world_point": [
+          2533,
+          2214,
+          0
+        ],
+        "scene": [
+          45,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          616,
+          169,
+          32,
+          32
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48870,
+        "name": "null",
+        "world_point": [
+          2533,
+          2217,
+          0
+        ],
+        "scene": [
+          45,
+          49
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          699,
+          215,
+          33,
+          36
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48876,
+        "name": "null",
+        "world_point": [
+          2533,
+          2218,
+          0
+        ],
+        "scene": [
+          45,
+          50
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          732,
+          234,
+          43,
+          38
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48873,
+        "name": "null",
+        "world_point": [
+          2533,
+          2219,
+          0
+        ],
+        "scene": [
+          45,
+          51
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          759,
+          248,
+          46,
+          43
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48870,
+        "name": "null",
+        "world_point": [
+          2533,
+          2220,
+          0
+        ],
+        "scene": [
+          45,
+          52
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          789,
+          266,
+          34,
+          37
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2533,
+          2221,
+          0
+        ],
+        "scene": [
+          45,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          846,
+          257,
+          60,
+          71
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48876,
+        "name": "null",
+        "world_point": [
+          2533,
+          2221,
+          0
+        ],
+        "scene": [
+          45,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          827,
+          285,
+          43,
+          43
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 62246,
+        "name": "null",
+        "world_point": [
+          2534,
+          2209,
+          0
+        ],
+        "scene": [
+          46,
+          41
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 3,
+        "distance": 6,
+        "screen_bounds": [
+          528,
+          148,
+          207,
+          138
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2534,
+          2221,
+          0
+        ],
+        "scene": [
+          46,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          831,
+          284,
+          59,
+          69
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 62252,
+        "name": "null",
+        "world_point": [
+          2534,
+          2221,
+          0
+        ],
+        "scene": [
+          46,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 5,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          845,
+          298,
+          28,
+          32
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48874,
+        "name": "null",
+        "world_point": [
+          2534,
+          2221,
+          0
+        ],
+        "scene": [
+          46,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          805,
+          310,
+          50,
+          43
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62202,
+        "name": "null",
+        "world_point": [
+          2535,
+          2209,
+          0
+        ],
+        "scene": [
+          47,
+          41
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "distance": 6,
+        "screen_bounds": [
+          451,
+          110,
+          48,
+          108
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2535,
+          2221,
+          0
+        ],
+        "scene": [
+          47,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          814,
+          312,
+          60,
+          68
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48875,
+        "name": "null",
+        "world_point": [
+          2535,
+          2221,
+          0
+        ],
+        "scene": [
+          47,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          793,
+          337,
+          46,
+          41
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16824,
+        "name": "null",
+        "world_point": [
+          2536,
+          2209,
+          0
+        ],
+        "scene": [
+          48,
+          41
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 6,
+        "screen_bounds": [
+          444,
+          148,
+          32,
+          37
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 42622,
+        "name": "null",
+        "world_point": [
+          2536,
+          2221,
+          0
+        ],
+        "scene": [
+          48,
+          53
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "distance": 6,
+        "screen_bounds": [
+          782,
+          360,
+          59,
+          50
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2536,
+          2221,
+          0
+        ],
+        "scene": [
+          48,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          797,
+          342,
+          59,
+          67
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "DECORATIVE",
+        "id": 62252,
+        "name": "null",
+        "world_point": [
+          2536,
+          2221,
+          0
+        ],
+        "scene": [
+          48,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 5,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          810,
+          356,
+          28,
+          32
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48876,
+        "name": "null",
+        "world_point": [
+          2536,
+          2221,
+          0
+        ],
+        "scene": [
+          48,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          777,
+          362,
+          47,
+          48
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16825,
+        "name": "null",
+        "world_point": [
+          2537,
+          2209,
+          0
+        ],
+        "scene": [
+          49,
+          41
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 6,
+        "screen_bounds": [
+          410,
+          168,
+          44,
+          42
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2537,
+          2221,
+          0
+        ],
+        "scene": [
+          49,
+          53
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 512,
+        "loc_shape": 9,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          753,
+          373,
+          85,
+          49
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48874,
+        "name": "null",
+        "world_point": [
+          2537,
+          2221,
+          0
+        ],
+        "scene": [
+          49,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          753,
+          389,
+          53,
+          50
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3708,
+        "name": "null",
+        "world_point": [
+          2538,
+          2209,
+          0
+        ],
+        "scene": [
+          50,
+          41
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 6,
+        "screen_bounds": [
+          388,
+          197,
+          41,
+          32
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62202,
+        "name": "null",
+        "world_point": [
+          2538,
+          2221,
+          0
+        ],
+        "scene": [
+          50,
+          53
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "distance": 6,
+        "screen_bounds": [
+          715,
+          406,
+          86,
+          84
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16823,
+        "name": "null",
+        "world_point": [
+          2539,
+          2209,
+          0
+        ],
+        "scene": [
+          51,
+          41
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          369,
+          210,
+          39,
+          38
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 62206,
+        "name": "null",
+        "world_point": [
+          2539,
+          2221,
+          0
+        ],
+        "scene": [
+          51,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          696,
+          449,
+          72,
+          69
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3708,
+        "name": "null",
+        "world_point": [
+          2540,
+          2221,
+          0
+        ],
+        "scene": [
+          52,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 6,
+        "screen_bounds": [
+          695,
+          484,
+          49,
+          49
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62203,
+        "name": "null",
+        "world_point": [
+          2541,
+          2221,
+          0
+        ],
+        "scene": [
+          53,
+          53
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "distance": 6,
+        "screen_bounds": [
+          658,
+          513,
+          78,
+          65
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62204,
+        "name": "null",
+        "world_point": [
+          2542,
+          2209,
+          0
+        ],
+        "scene": [
+          54,
+          41
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "distance": 6,
+        "screen_bounds": [
+          303,
+          301,
+          69,
+          76
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 16823,
+        "name": "null",
+        "world_point": [
+          2542,
+          2221,
+          0
+        ],
+        "scene": [
+          54,
+          53
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          659,
+          551,
+          48,
+          51
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62203,
+        "name": "null",
+        "world_point": [
+          2543,
+          2221,
+          0
+        ],
+        "scene": [
+          55,
+          53
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 512,
+        "loc_shape": 10,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          617,
+          588,
+          72,
+          55
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3709,
+        "name": "null",
+        "world_point": [
+          2544,
+          2209,
+          0
+        ],
+        "scene": [
+          56,
+          41
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          280,
+          371,
+          27,
+          33
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62204,
+        "name": "null",
+        "world_point": [
+          2544,
+          2221,
+          0
+        ],
+        "scene": [
+          56,
+          53
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 512,
+        "loc_shape": 10,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          595,
+          629,
+          66,
+          55
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62204,
+        "name": "null",
+        "world_point": [
+          2545,
+          2209,
+          0
+        ],
+        "scene": [
+          57,
+          41
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 512,
+        "loc_shape": 10,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          253,
+          400,
+          73,
+          63
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 61180,
+        "name": "null",
+        "world_point": [
+          2545,
+          2210,
+          0
+        ],
+        "scene": [
+          57,
+          42
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 0,
+        "loc_shape": 10,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          243,
+          392,
+          96,
+          82
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62204,
+        "name": "null",
+        "world_point": [
+          2545,
+          2211,
+          0
+        ],
+        "scene": [
+          57,
+          43
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 0,
+        "loc_shape": 10,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          267,
+          411,
+          80,
+          73
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3709,
+        "name": "null",
+        "world_point": [
+          2545,
+          2212,
+          0
+        ],
+        "scene": [
+          57,
+          44
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 2,
+        "distance": 6,
+        "screen_bounds": [
+          294,
+          437,
+          37,
+          34
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 62206,
+        "name": "null",
+        "world_point": [
+          2545,
+          2213,
+          0
+        ],
+        "scene": [
+          57,
+          45
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 3,
+        "distance": 6,
+        "screen_bounds": [
+          313,
+          449,
+          74,
+          70
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 3708,
+        "name": "null",
+        "world_point": [
+          2545,
+          2214,
+          0
+        ],
+        "scene": [
+          57,
+          46
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          343,
+          474,
+          51,
+          50
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62203,
+        "name": "null",
+        "world_point": [
+          2545,
+          2215,
+          0
+        ],
+        "scene": [
+          57,
+          47
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 512,
+        "loc_shape": 10,
+        "loc_rotation": 1,
+        "distance": 6,
+        "screen_bounds": [
+          365,
+          495,
+          76,
+          66
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62202,
+        "name": "null",
+        "world_point": [
+          2545,
+          2218,
+          0
+        ],
+        "scene": [
+          57,
+          50
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1024,
+        "loc_shape": 10,
+        "loc_rotation": 2,
+        "distance": 6,
+        "screen_bounds": [
+          465,
+          578,
+          62,
+          56
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62204,
+        "name": "null",
+        "world_point": [
+          2545,
+          2219,
+          0
+        ],
+        "scene": [
+          57,
+          51
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1024,
+        "loc_shape": 10,
+        "loc_rotation": 2,
+        "distance": 6,
+        "screen_bounds": [
+          506,
+          607,
+          50,
+          60
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62203,
+        "name": "null",
+        "world_point": [
+          2545,
+          2220,
+          0
+        ],
+        "scene": [
+          57,
+          52
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 0,
+        "loc_shape": 10,
+        "loc_rotation": 0,
+        "distance": 6,
+        "screen_bounds": [
+          542,
+          637,
+          51,
+          62
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62201,
+        "name": "null",
+        "world_point": [
+          2545,
+          2221,
+          0
+        ],
+        "scene": [
+          57,
+          53
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 1536,
+        "loc_shape": 10,
+        "loc_rotation": 3,
+        "distance": 6,
+        "screen_bounds": [
+          571,
+          662,
+          62,
+          46
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GAME_OBJECT",
+        "id": 62202,
+        "name": "null",
+        "world_point": [
+          2532,
+          2208,
+          0
+        ],
+        "scene": [
+          44,
+          40
+        ],
+        "worldview": 0,
+        "size": [
+          1,
+          1
+        ],
+        "orientation": 0,
+        "loc_shape": 10,
+        "loc_rotation": 0,
+        "distance": 7,
+        "screen_bounds": [
+          490,
+          76,
+          41,
+          100
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "WALL",
+        "id": 62227,
+        "name": "null",
+        "world_point": [
+          2532,
+          2210,
+          0
+        ],
+        "scene": [
+          44,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 0,
+        "loc_rotation": 3,
+        "distance": 7,
+        "screen_bounds": [
+          532,
+          46,
+          28,
+          75
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48872,
+        "name": "null",
+        "world_point": [
+          2532,
+          2210,
+          0
+        ],
+        "scene": [
+          44,
+          42
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 7,
+        "screen_bounds": [
+          542,
+          96,
+          31,
+          30
+        ]
+      },
+      {
+        "type": "OBJECT",
+        "object_kind": "GROUND",
+        "id": 48869,
+        "name": "null",
+        "world_point": [
+          2532,
+          2211,
+          0
+        ],
+        "scene": [
+          44,
+          43
+        ],
+        "worldview": 0,
+        "loc_shape": 22,
+        "loc_rotation": 0,
+        "distance": 7,
+        "screen_bounds": [
+          562,
+          112,
+          34,
+          26
+        ]
+      }
+    ]
+  },
+  "files": {
+    "marked": "marked.png",
+    "clean": "clean.png"
+  }
+}
