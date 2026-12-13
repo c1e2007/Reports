@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_17-11-40_build-door-hotspot-still-showing-outside-2070",
+      "title": "Build door hotspot, still showing outside of build mode",
+      "status": "open",
+      "priority": "High",
+      "category": "Construction",
+      "createdAt": "2026-12-13T23:11:40.781673Z",
+      "updatedAt": "2026-12-13T23:11:40.781673Z",
+      "reporter": "joe",
+      "marks": 2,
+      "summary": "the build door hotspots still show when you are not in building mode",
+      "where": "10745, 123, 1"
+    },
+    {
       "id": "2026-12-13_13-38-41_quick-use-archive-transporter-nothing-ha-67a5",
       "title": "Quick-use Archive transporter: nothing happens",
       "status": "open",
