@@ -2,11 +2,17 @@
   "id": "2026-12-13_00-35-02_superior-garden-walls-8a1d",
   "status": "open",
   "createdAt": "2026-12-13T06:35:02.991731700Z",
-  "updatedAt": "2026-12-13T06:35:02.991731700Z",
+  "updatedAt": "2026-12-13T06:40:04.938Z",
   "title": "Superior Garden Walls",
   "priority": "High",
   "category": "Construction",
-  "notes": [],
+  "notes": [
+    {
+      "text": "Only checked on the marble wall, could possible be all superior garden walls.",
+      "by": "c1e2007",
+      "at": "2026-12-13T06:40:04.938Z"
+    }
+  ],
   "claudeNotes": [],
   "format": "callout-report/1",
   "report_id": "2026-12-13_00-35-02_superior-garden-walls",
