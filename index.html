@@ -711,7 +711,7 @@ pre.raw { margin: 4px 0 0; max-height: 400px; overflow: auto; padding: 10px; fon
 		(Array.isArray(r.claudeNotes) ? r.claudeNotes : []).forEach(function (n) { all.push({ n: n, claude: true }); });
 		all.sort(function (a, b) { return str(a.n && a.n.at).localeCompare(str(b.n && b.n.at)); });
 		var box = el("div", { class: "notes" });
-		if (!all.length) box.appendChild(el("div", { class: "hint", text: "No developer notes yet." }));
+		if (!all.length) box.appendChild(el("div", { class: "hint", text: "No notes yet." }));
 		all.forEach(function (x) {
 			var n = typeof x.n === "string" ? { text: x.n } : (x.n || {});
 			box.appendChild(el("div", { class: "devnote" + (x.claude ? " claude" : "") }, [
