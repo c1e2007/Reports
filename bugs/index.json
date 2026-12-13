@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_00-37-03_all-objects-have-the-build-menu-options-f6f5",
+      "title": "All objects have the build menu options outside of building mode",
+      "status": "open",
+      "priority": "Medium",
+      "category": "Construction",
+      "createdAt": "2026-12-13T06:37:03.078762300Z",
+      "updatedAt": "2026-12-13T06:37:03.078762300Z",
+      "reporter": "joe",
+      "marks": 1,
+      "summary": "All building mode features on objects in the house show when you are not in building mode (Ignore tile coordnate)",
+      "where": "10942, 122, 1"
+    },
+    {
       "id": "2026-12-13_00-35-02_superior-garden-walls-8a1d",
       "title": "Superior Garden Walls",
       "status": "open",
