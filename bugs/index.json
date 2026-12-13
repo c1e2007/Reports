@@ -2,6 +2,22 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_05-29-09_sit-on-gnome-bench-nothing-happens-2c02",
+      "title": "Sit-on Gnome bench: nothing happens",
+      "status": "open",
+      "priority": "Medium",
+      "category": "Construction",
+      "createdAt": "2026-12-13T11:29:09.688550100Z",
+      "updatedAt": "2026-12-13T11:29:09.688550100Z",
+      "reporter": "joe",
+      "marks": 1,
+      "summary": "Sit-on Gnome bench (object 29273, option 1) at 10369, 120, 1 says \"Nothing interesting happens.\"",
+      "where": "10369, 121, 1",
+      "tags": [
+        "Not built yet"
+      ]
+    },
+    {
       "id": "2026-12-13_05-27-17_sit-on-obsidian-bench-nothing-happens-93e6",
       "title": "Sit-on Obsidian bench: nothing happens",
       "status": "open",
