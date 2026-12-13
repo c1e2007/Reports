@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_01-06-25_plugin-changes-d4f4",
+      "title": "Plugin Changes",
+      "status": "open",
+      "priority": "High",
+      "category": "Other",
+      "createdAt": "2026-12-13T07:06:25.376420100Z",
+      "updatedAt": "2026-12-13T07:06:25.376420100Z",
+      "reporter": "joe",
+      "marks": 3,
+      "summary": "Move the thing at the top of the markup tool to the top of the chat box and make it in a box so it cant be clicked through(not being able...",
+      "where": "2956, 3233, 0"
+    },
+    {
       "id": "2026-12-13_00-52-16_room-creation-menu-missing-rooms-b0af",
       "title": "Room creation menu missing rooms",
       "status": "open",
