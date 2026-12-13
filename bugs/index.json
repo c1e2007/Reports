@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_00-47-18_poh-logout-issue-f520",
+      "title": "POH Logout issue",
+      "status": "open",
+      "priority": "High",
+      "category": "Construction",
+      "createdAt": "2026-12-13T06:47:18.530547700Z",
+      "updatedAt": "2026-12-13T06:47:18.530547700Z",
+      "reporter": null,
+      "marks": 3,
+      "summary": "Afk time out/forced logout while in your home puts you here when logging back in, can use ::tele or the stuck button to get out",
+      "where": ""
+    },
+    {
       "id": "2026-12-13_00-37-03_all-objects-have-the-build-menu-options-f6f5",
       "title": "All objects have the build menu options outside of building mode",
       "status": "open",
