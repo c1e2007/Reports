@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_00-35-02_superior-garden-walls-8a1d",
+      "title": "Superior Garden Walls",
+      "status": "open",
+      "priority": "High",
+      "category": "Construction",
+      "createdAt": "2026-12-13T06:35:02.991731700Z",
+      "updatedAt": "2026-12-13T06:35:02.991731700Z",
+      "reporter": "joe",
+      "marks": 8,
+      "summary": "Walls in the superior garden need to extend one more tile toward the door all the way around",
+      "where": "10945, 122, 1"
+    },
+    {
       "id": "2026-12-12_23-48-12_mad-angel-entrance-stairs-cf1e",
       "title": "Mad Angel - Entrance/Stairs",
       "status": "fixed",
