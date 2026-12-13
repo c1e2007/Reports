@@ -2,6 +2,22 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_05-19-02_play-organ-nothing-happens-0909",
+      "title": "Play Organ: nothing happens",
+      "status": "open",
+      "priority": "Low",
+      "category": "Construction",
+      "createdAt": "2026-12-13T11:19:02.651837500Z",
+      "updatedAt": "2026-12-13T11:19:02.651837500Z",
+      "reporter": "joe",
+      "marks": 1,
+      "summary": "Play Organ (object 13216, option 1) at 10367, 131, 1 says \"Nothing interesting happens.\"",
+      "where": "10366, 131, 1",
+      "tags": [
+        "Not built yet"
+      ]
+    },
+    {
       "id": "2026-12-13_05-16-54_configure-boss-lair-display-nothing-happ-ad50",
       "title": "Configure Boss lair display: nothing happens",
       "status": "open",
