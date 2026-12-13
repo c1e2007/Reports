@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_00-50-26_poh-doors-3afd",
+      "title": "POH Doors",
+      "status": "open",
+      "priority": "High",
+      "category": "Construction",
+      "createdAt": "2026-12-13T06:50:26.331641Z",
+      "updatedAt": "2026-12-13T06:50:26.331641Z",
+      "reporter": "joe",
+      "marks": 2,
+      "summary": "Doors dont open correctly",
+      "where": "11130, 123, 1"
+    },
+    {
       "id": "2026-12-13_00-47-18_poh-logout-issue-f520",
       "title": "POH Logout issue",
       "status": "open",
