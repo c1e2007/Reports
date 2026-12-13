@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_00-52-16_room-creation-menu-missing-rooms-b0af",
+      "title": "Room creation menu missing rooms",
+      "status": "open",
+      "priority": "High",
+      "category": "Construction",
+      "createdAt": "2026-12-13T06:52:16.517008400Z",
+      "updatedAt": "2026-12-13T06:52:16.517008400Z",
+      "reporter": "joe",
+      "marks": 1,
+      "summary": "Missing the remaining rooms on the room creation menu. (missing rooms added in other notes)",
+      "where": "11331, 120, 1"
+    },
+    {
       "id": "2026-12-13_00-50-26_poh-doors-3afd",
       "title": "POH Doors",
       "status": "open",
