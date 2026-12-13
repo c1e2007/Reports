@@ -2,11 +2,17 @@
   "id": "2026-12-12_23-48-12_mad-angel-entrance-stairs-cf1e",
   "status": "fixed",
   "createdAt": "2026-12-13T05:48:12.445139200Z",
-  "updatedAt": "2026-12-13T05:50:04.895Z",
+  "updatedAt": "2026-12-13T11:36:26.094Z",
   "title": "Mad Angel - Entrance/Stairs",
   "priority": "Medium",
   "category": "Bosses",
-  "notes": [],
+  "notes": [
+    {
+      "text": "This was not a bug WAS just doing a plugin test",
+      "by": "c1e2007",
+      "at": "2026-12-13T11:36:26.094Z"
+    }
+  ],
   "claudeNotes": [],
   "format": "callout-report/1",
   "report_id": "2026-12-12_23-48-12_mad-angel-entrance-stairs",
