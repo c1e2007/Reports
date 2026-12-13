@@ -2,6 +2,22 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_13-38-41_quick-use-archive-transporter-nothing-ha-67a5",
+      "title": "Quick-use Archive transporter: nothing happens",
+      "status": "open",
+      "priority": "Medium",
+      "category": "Interfaces",
+      "createdAt": "2026-12-13T19:38:41.360873300Z",
+      "updatedAt": "2026-12-13T19:38:41.360873300Z",
+      "reporter": "joe",
+      "marks": 1,
+      "summary": "Quick-use Archive transporter (object 63087, option 2) at 13780, 95, 0 says \"Nothing interesting happens.\"",
+      "where": "13779, 95, 0",
+      "tags": [
+        "Not built yet"
+      ]
+    },
+    {
       "id": "2026-12-13_13-13-37_removing-stuff-in-build-mode-a25b",
       "title": "Removing stuff in build mode.",
       "status": "open",
