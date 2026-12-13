@@ -2,6 +2,22 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_05-27-17_sit-on-obsidian-bench-nothing-happens-93e6",
+      "title": "Sit-on Obsidian bench: nothing happens",
+      "status": "open",
+      "priority": "Medium",
+      "category": "Construction",
+      "createdAt": "2026-12-13T11:27:17.399678300Z",
+      "updatedAt": "2026-12-13T11:27:17.399678300Z",
+      "reporter": "joe",
+      "marks": 1,
+      "summary": "Sit-on Obsidian bench (object 29277, option 1) at 10368, 122, 1 says \"Nothing interesting happens.\"",
+      "where": "10369, 122, 1",
+      "tags": [
+        "Not built yet"
+      ]
+    },
+    {
       "id": "2026-12-13_05-23-05_superior-garden-fence-additional-info-c859",
       "title": "Superior Garden Fence Additional info",
       "status": "open",
