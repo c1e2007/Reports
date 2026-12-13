@@ -1,4 +1,18 @@
 {
   "format": "callout-dashboard/1",
-  "bugs": []
+  "bugs": [
+    {
+      "id": "2026-12-12_23-48-12_mad-angel-entrance-stairs-cf1e",
+      "title": "Mad Angel - Entrance/Stairs",
+      "status": "open",
+      "priority": "Medium",
+      "category": "Bosses",
+      "createdAt": "2026-12-13T05:48:12.445139200Z",
+      "updatedAt": "2026-12-13T05:48:12.445139200Z",
+      "reporter": "joe",
+      "marks": 2,
+      "summary": "entrance",
+      "where": "2539, 2215, 0"
+    }
+  ]
 }
