@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_13-13-37_removing-stuff-in-build-mode-a25b",
+      "title": "Removing stuff in build mode.",
+      "status": "open",
+      "priority": "High",
+      "category": "Construction",
+      "createdAt": "2026-12-13T19:13:37.155097400Z",
+      "updatedAt": "2026-12-13T19:13:37.155097400Z",
+      "reporter": "joe",
+      "marks": 0,
+      "summary": "",
+      "where": "12676, 105, 1"
+    },
+    {
       "id": "2026-12-13_12-59-09_construction-a838",
       "title": "Construction",
       "status": "open",
