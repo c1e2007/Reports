@@ -47,7 +47,7 @@ button, input, textarea, select { font: inherit; color: inherit; }
 }
 .topbar .inner { max-width: 1080px; margin: 0 auto; padding: 10px 20px; display: flex; align-items: center; gap: 14px; }
 .brand { display: flex; align-items: center; gap: 10px; }
-.brand .mark { width: 32px; height: 32px; object-fit: contain; image-rendering: pixelated; }
+.brand .brand-icon { width: 34px; height: 34px; object-fit: contain; }
 .brand .logo { font-size: 24px; color: var(--gold); text-shadow: 1px 1px 0 #000; }
 .topbar .spacer { flex: 1; }
 
@@ -198,7 +198,7 @@ pre.raw { margin: 4px 0 0; max-height: 400px; overflow: auto; padding: 10px; fon
 <body>
 <header class="topbar">
 	<div class="inner">
-		<div class="brand"><img class="mark" id="brandIcon" alt=""><span class="logo rs">Bug Reports</span></div>
+		<div class="brand"><img class="brand-icon" id="brandIcon" alt=""><span class="logo rs">Bug Reports</span></div>
 		<span class="spacer"></span>
 		<button class="btn ghost" id="refreshBtn" type="button">Refresh</button>
 		<button class="btn ghost" id="settingsBtn" type="button">Settings</button>
@@ -922,7 +922,7 @@ pre.raw { margin: 4px 0 0; max-height: 400px; overflow: auto; padding: 10px; fon
 
 	var brand = document.getElementById("brandIcon");
 	brand.addEventListener("error", function () { brand.remove(); });
-	brand.src = wikiFile("Clue scroll (easy).png");
+	brand.src = wikiFile("Clue scroll (easy) detail.png");
 	document.getElementById("settingsBtn").addEventListener("click", openSettings);
 	document.getElementById("refreshBtn").addEventListener("click", function () { state.reports = {}; start(); });
 	window.addEventListener("hashchange", route);
