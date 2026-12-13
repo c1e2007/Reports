@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_12-59-09_construction-a838",
+      "title": "Construction",
+      "status": "open",
+      "priority": "High",
+      "category": "Construction",
+      "createdAt": "2026-12-13T18:59:09.449758100Z",
+      "updatedAt": "2026-12-13T18:59:09.449758100Z",
+      "reporter": "joe",
+      "marks": 0,
+      "summary": "",
+      "where": "10555, 120, 1"
+    },
+    {
       "id": "2026-12-13_05-29-09_sit-on-gnome-bench-nothing-happens-2c02",
       "title": "Sit-on Gnome bench: nothing happens",
       "status": "open",
