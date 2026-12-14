@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_18-41-10_adventurer-paths-5f2b",
+      "title": "adventurer paths.",
+      "status": "open",
+      "priority": "Low",
+      "category": "Other",
+      "createdAt": "2026-12-14T00:41:10.055645200Z",
+      "updatedAt": "2026-12-14T00:41:10.055645200Z",
+      "reporter": "joe",
+      "marks": 3,
+      "summary": "Adventurer paths, add admin features.",
+      "where": "3032, 3200, 0"
+    },
+    {
       "id": "2026-12-13_18-14-58_no-build-mode-door-hotspots-177e",
       "title": "no build mode door hotspots",
       "status": "open",
