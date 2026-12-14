@@ -2,6 +2,19 @@
   "format": "callout-dashboard/1",
   "bugs": [
     {
+      "id": "2026-12-13_18-14-58_no-build-mode-door-hotspots-177e",
+      "title": "no build mode door hotspots",
+      "status": "open",
+      "priority": "Medium",
+      "category": "Construction",
+      "createdAt": "2026-12-14T00:14:58.782531600Z",
+      "updatedAt": "2026-12-14T00:14:58.782531600Z",
+      "reporter": "joe",
+      "marks": 1,
+      "summary": "door hotspots still showing when not in build mode!",
+      "where": "10940, 128, 1"
+    },
+    {
       "id": "2026-12-13_17-11-40_build-door-hotspot-still-showing-outside-2070",
       "title": "Build door hotspot, still showing outside of build mode",
       "status": "open",
